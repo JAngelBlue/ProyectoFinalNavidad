@@ -1,0 +1,98 @@
+.fondo {
+    background-color: #690000;
+    border-radius: 15px;
+    border: 5px solid hsl(43, 74%, 49%);
+
+    background-image: 
+        radial-gradient(white 1.5px, transparent 0),
+        radial-gradient(white 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 0);
+
+    background-size: 113px 113px, 79px 79px, 173px 173px, 53px 53px;
+    background-position: 0 0, 37px 51px, 89px 23px, 19px 41px; 
+  
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    color: white;
+}
+
+.fondo > h1 {
+    font-size: 1.5rem;
+    color: #ffd700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    margin: 0 0 5px 0;
+}
+
+.fondo > p {
+    font-size: 0.95rem;
+    margin: 0 0 15px 0;
+}
+
+/* GRILLA MOSAICO COMPACTA */
+.galeria {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 12px;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 2px dashed rgba(212, 175, 55, 0.5);
+    border-radius: 14px;
+}
+
+.galeria > div {
+    display: flex;
+    width: 100%;
+}
+
+/* Tarjetas más compactas solo dentro de Galeria */
+.galeria .cartilla {
+    width: 100%;
+    padding: 12px 14px;
+    gap: 8px;
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+/* Títulos, imágenes y textos más proporcionados */
+.galeria .cartilla h1 {
+    font-size: 1.1rem;
+}
+
+.galeria .cartilla img {
+    width: 95px;
+    height: 95px;
+}
+
+.galeria .cartilla p {
+    font-size: 0.82rem;
+    line-height: 1.3;
+}
+
+/* PELÍCULA DESTACADA (Izquierda, 2 filas) */
+.imagen1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+}
+.imagen1 .cartilla {
+    justify-content: center;
+    gap: 14px;
+}
+.imagen1 .cartilla img {
+    width: 145px;
+    height: 145px;
+}
+.imagen1 .cartilla h1 {
+    font-size: 1.35rem;
+}
+.imagen1 .cartilla p {
+    font-size: 0.9rem;
+}
+
+/* LAS OTRAS 4 EN CUADRÍCULA 2x2 */
+.imagen2 { grid-column: 2 / 3; grid-row: 1 / 2; }
+.imagen3 { grid-column: 3 / 4; grid-row: 1 / 2; }
+.imagen4 { grid-column: 2 / 3; grid-row: 2 / 3; }
+.imagen5 { grid-column: 3 / 4; grid-row: 2 / 3; }

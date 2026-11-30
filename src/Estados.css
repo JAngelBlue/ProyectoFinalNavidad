@@ -1,0 +1,132 @@
+.fondo-estados {
+    background-color: #690000;
+    border-radius: 15px;
+    border: 5px solid hsl(43, 74%, 49%);
+    height: 100%;
+    background-image: 
+        radial-gradient(white 1.5px, transparent 0),
+        radial-gradient(white 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 0);
+
+    background-size: 
+        113px 113px, 
+        79px 79px, 
+        173px 173px, 
+        53px 53px;
+
+    background-position: 
+        0 0, 
+        37px 51px, 
+        89px 23px, 
+        19px 41px;
+
+    text-align: center;
+    padding: 18px;
+    color: white;
+}
+
+.fondo-estados > h1 {
+    color: #ffd700;
+    font-size: 1.6rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    margin: 0 0 5px 0;
+}
+
+.fondo-estados > p {
+    font-size: 0.95rem;
+    margin: 0 0 18px 0;
+}
+
+.grilla-votos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 15px;
+}
+
+.tarjeta-voto {
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+    padding: 15px 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tarjeta-voto img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 12px rgba(255, 165, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+.tarjeta-voto h3 {
+    color: #ffd700;
+    font-size: 1rem;
+    margin: 0 0 10px 0;
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+}
+
+.puntuacion {
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.5);
+    margin-bottom: 12px;
+}
+
+.botones-voto {
+    display: flex;
+    gap: 12px;
+}
+
+.botones-voto button {
+    width: 45px;
+    height: 36px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    border: 2px solid #ffd700;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-menos {
+    background-color: #922b21;
+}
+
+.btn-mas {
+    background-color: #145a32;
+}
+
+.resumen-total {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 2px dashed #d4af37;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.resumen-total h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.resumen-total span {
+    color: #ffd700;
+    font-size: 1.35rem;
+    margin-left: 6px;
+}

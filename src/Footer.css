@@ -1,0 +1,56 @@
+.footer-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px; /* Lo separa un poco del contenido de arriba */
+    height: auto; /* Sobrescribe el height: 100% de .fondo para que no sea gigante */
+}
+
+.footer-tarjeta {
+    background: rgba(0, 0, 0, 0.35); /* Mismo efecto cristal de tus cartillas */
+    backdrop-filter: blur(6px);
+    border: 2px solid hsl(43, 74%, 49%); /* Tu mismo tono dorado */
+    border-radius: 15px;
+    padding: 20px 40px;
+    max-width: 600px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Separa cada línea de texto de forma uniforme */
+}
+
+.footer-marca {
+    color: #ffd700;
+    font-size: 1.5rem;
+    margin: 0;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.footer-autor {
+    color: #ffffff;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.footer-correo a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.footer-correo a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.8);
+}
+
+.footer-copy {
+    color: #dcdcdc;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    border-top: 1px solid rgba(255, 215, 0, 0.3); /* Línea divisoria dorada sutil */
+    padding-top: 8px;
+}

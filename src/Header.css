@@ -1,0 +1,40 @@
+.fondo {
+    background-color: #690000;
+    border-radius: 15px;
+    border-width: 5px;
+    border-color: hsl(43, 74%, 49%);
+    border-style: solid;
+
+    background-image: 
+    radial-gradient(white 1.5px, transparent 0),
+    radial-gradient(white 1px, transparent 0),
+    radial-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 0),
+    radial-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 0);
+
+  /* Tamaños primos entre sí para evitar que el patrón se vea repetitivo */
+  background-size: 
+    113px 113px, 
+    79px 79px, 
+    173px 173px, 
+    53px 53px;
+
+  /* Desplazamiento de cada capa para desalinear los puntos */
+  background-position: 
+    0 0, 
+    37px 51px, 
+    89px 23px, 
+    19px 41px; 
+  
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding: 15px;
+  margin: 0px;
+}
+h1{
+    color: white;
+
+}
+p{
+    color: white;
+}

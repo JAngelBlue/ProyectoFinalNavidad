@@ -1,0 +1,139 @@
+.fondo-libre {
+    background-color: #690000;
+    border-radius: 15px;
+    border: 5px solid hsl(43, 74%, 49%);
+
+    background-image: 
+        radial-gradient(white 1.5px, transparent 0),
+        radial-gradient(white 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 0);
+
+    background-size: 
+        113px 113px, 
+        79px 79px, 
+        173px 173px, 
+        53px 53px;
+
+    background-position: 
+        0 0, 
+        37px 51px, 
+        89px 23px, 
+        19px 41px;
+
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.fondo-libre > h1 {
+    color: #ffd700;
+    font-size: 1.6rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    margin: 0 0 6px 0;
+}
+
+.fondo-libre > p {
+    font-size: 0.95rem;
+    margin: 0 0 20px 0;
+}
+
+/* Grilla de 2 columnas: Carta ancha a la izquierda y detalles a la derecha */
+.contenedor-carta {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Estilo de la hoja de carta */
+.hoja-carta {
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.hoja-carta h2 {
+    color: #ffd700;
+    font-size: 1.35rem;
+    margin: 0;
+    border-bottom: 1px dashed #d4af37;
+    padding-bottom: 8px;
+}
+
+.campo-carta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-carta label {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.campo-carta input,
+.campo-carta select,
+.campo-carta textarea {
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #2c0000;
+    border: 2px solid #d4af37;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    outline: none;
+}
+
+.campo-carta textarea {
+    resize: none;
+}
+
+.btn-enviar-santa {
+    background-color: #145a32;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px;
+    border: 2px solid #ffd700;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Columna derecha decorativa */
+.panel-polo-norte {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarjeta-info {
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    border: 2px dashed #d4af37;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.tarjeta-info h3 {
+    color: #ffd700;
+    margin: 0 0 10px 0;
+    font-size: 1.15rem;
+}
+
+.tarjeta-info p {
+    margin: 6px 0;
+    font-size: 0.92rem;
+    color: #f8f9fa;
+}
